@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Анализ коммуникаций ЦБ РФ - Level 5 v4.0</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        .header { background: linear-gradient(135deg, #1f4e79, #2d6f9e); color: white; padding: 30px; border-radius: 10px; margin-bottom: 30px; }
+        .header h1 { margin: 0; font-size: 28px; }
+        .section { background: white; margin: 20px 0; padding: 25px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .hawkish { border-left: 5px solid #DC143C; }
+        .dovish { border-left: 5px solid #4169E1; }
+        .neutral { border-left: 5px solid #FFA500; }
+        .shock { border-left: 5px solid #8B4513; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: #1f4e79; color: white; }
+        tr:nth-child(even) { background: #f9f9f9; }
+        .stats { display: flex; justify-content: space-around; margin: 20px 0; }
+        .stat-box { text-align: center; padding: 20px; background: #f0f4f8; border-radius: 8px; min-width: 150px; }
+        .stat-value { font-size: 32px; font-weight: bold; color: #1f4e79; }
+        .stat-label { font-size: 14px; color: #666; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Анализ коммуникаций ЦБ РФ</h1>
+        <p>Level 5 v4.0: Taxonomy-Guided Reasoning (адаптация Ornithologist, RBA 2025)</p>
+        <p>Период: 2022-2024 | Документов: 26</p>
+    </div>
+    
+    <div class="section">
+        <h2>Ключевые метрики</h2>
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-value">76.9%</div>
+                <div class="stat-label">Точность модели</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-value">0.22</div>
+                <div class="stat-label">Средний HD Score</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-value">14</div>
+                <div class="stat-label">Тем таксономии</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-value">2</div>
+                <div class="stat-label">Внешних шоков</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>Результаты по заседаниям</h2>
+        <table>
+            <tr>
+                <th>Дата</th>
+                <th>HD Score</th>
+                <th>Категория</th>
+                <th>Шок</th>
+                <th>Совпадение</th>
+            </tr>
+    
+            <tr class="hawkish">
+                <td>11.02.2022</td>
+                <td>1.00</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="shock">
+                <td>28.02.2022</td>
+                <td>1.00</td>
+                <td>ВНЕШНИЕ ШОКИ</td>
+                <td>Да</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="shock">
+                <td>18.03.2022</td>
+                <td>0.68</td>
+                <td>ВНЕШНИЕ ШОКИ</td>
+                <td>Да</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>29.04.2022</td>
+                <td>-0.17</td>
+                <td>ГОЛУБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>10.06.2022</td>
+                <td>-0.31</td>
+                <td>ГОЛУБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>22.07.2022</td>
+                <td>-0.21</td>
+                <td>ГОЛУБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>16.09.2022</td>
+                <td>-0.14</td>
+                <td>ГОЛУБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>28.10.2022</td>
+                <td>0.00</td>
+                <td>ГОЛУБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Нет</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>16.12.2022</td>
+                <td>0.13</td>
+                <td>ВЫЖИДАТЕЛЬНАЯ ПОЗИЦИЯ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>10.02.2023</td>
+                <td>0.00</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Нет</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>17.03.2023</td>
+                <td>0.00</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Нет</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>28.04.2023</td>
+                <td>-0.18</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Нет</td>
+            </tr>
+        
+            <tr class="hawkish">
+                <td>09.06.2023</td>
+                <td>0.38</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>21.07.2023</td>
+                <td>0.18</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>15.08.2023</td>
+                <td>0.16</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>15.09.2023</td>
+                <td>0.16</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="hawkish">
+                <td>27.10.2023</td>
+                <td>0.44</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>15.12.2023</td>
+                <td>0.28</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>16.02.2024</td>
+                <td>0.29</td>
+                <td>ВЫЖИДАТЕЛЬНАЯ ПОЗИЦИЯ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>22.03.2024</td>
+                <td>0.15</td>
+                <td>ВЫЖИДАТЕЛЬНАЯ ПОЗИЦИЯ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="hawkish">
+                <td>26.04.2024</td>
+                <td>0.35</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Нет</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>07.06.2024</td>
+                <td>0.32</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>26.07.2024</td>
+                <td>0.22</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>13.09.2024</td>
+                <td>0.15</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="hawkish">
+                <td>25.10.2024</td>
+                <td>0.53</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Да</td>
+            </tr>
+        
+            <tr class="neutral">
+                <td>20.12.2024</td>
+                <td>0.24</td>
+                <td>ЯСТРЕБИНЫЙ СИГНАЛ</td>
+                <td>Нет</td>
+                <td>Нет</td>
+            </tr>
+        
+        </table>
+    </div>
+</body>
+</html>
+    
